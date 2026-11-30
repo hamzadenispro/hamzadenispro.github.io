@@ -1070,3 +1070,7 @@ body.is-ready .badge { opacity: 1; transform: none; }
 .projects__grid .project:not(.project--wide) .project__body { flex: 1; display: flex; flex-direction: column; }
 .projects__grid .project:not(.project--wide) .tags { margin-top: auto; }
 .project--wide .project__media:not(.project__media--chart) { aspect-ratio: 16 / 10; }
+
+.project__media--single img:only-child { transform: none; height: 86%; }
+.project:hover .project__media--single img:only-child { transform: scale(1.04); }
+.lb__gallery img[src*="com-eloquence-j1"] { max-width: 420px; margin: 0 auto; }

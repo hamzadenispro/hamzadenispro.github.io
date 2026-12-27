@@ -63,7 +63,7 @@
   const loader = $(".loader");
   const count = $("[data-loader-count]");
   const bar = $(".loader__bar i");
-  const ready = () => { body.classList.remove("is-loading"); body.classList.add("is-ready"); };
+  const ready = () => { body.classList.remove("is-loading"); body.classList.add("is-ready"); setTimeout(() => $$(".hero .reveal").forEach((el) => el.classList.add("is-in")), 900); };
   if (reduce || !loader) { loader && loader.remove(); ready(); }
   else {
     let n = 0, done = false;

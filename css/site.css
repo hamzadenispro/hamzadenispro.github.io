@@ -1,6 +1,6 @@
 /* ════════════════════════════════════════════════════════════════════════
    Hamza Denis — portfolio
-   Palette: paper · ink · orange. No light blue, no italics.
+   Palette: paper · ink · gold. No light blue, no italics.
    ════════════════════════════════════════════════════════════════════════ */
 :root {
   --paper: #F3EFE6;
@@ -12,13 +12,13 @@
   --muted-dark: #A9AEB5;
   --line: rgba(13, 27, 42, 0.14);
   --line-dark: rgba(243, 239, 230, 0.14);
-  --accent: #FF5B1F;
-  --accent-rgb: 255 91 31;
+  --accent: #C9A44C;
+  --accent-rgb: 201 164 76;
   --on-accent: #0D1B2A;
-  --accent-text: #B8400E; /* accent readable as small text on paper */
-  --accent-dark: var(--accent);        /* accent used on navy backgrounds */
-  --accent-dark-rgb: var(--accent-rgb);
-  --on-accent-dark: var(--on-accent);
+  --accent-text: #8A6716; /* gold readable as small text on paper */
+  --accent-dark: #D4B05A;  /* gold used on navy backgrounds */
+  --accent-dark-rgb: 212 176 90;
+  --on-accent-dark: #0D1B2A;
   --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;

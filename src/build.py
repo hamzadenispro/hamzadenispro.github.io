@@ -164,8 +164,15 @@ def build():
         html = body.replace("{{lang}}", lang).replace("{{self}}", self_)
         html = html.replace("{{other}}", other).replace("{{v}}", v)
         html = pick(html, lang)
+        # The redesign lives in /nouveau/ (preview); shared files stay at the root.
+        for d in ("assets/", "css/", "js/"):
+            html = html.replace(f'"{d}', f'"../{d}')
+        html = html.replace("hamzadenispro.github.io/", "hamzadenispro.github.io/nouveau/")
+        html = html.replace("/nouveau/assets/img/og-image.jpg", "/assets/img/og-image-nouveau.jpg")
+        html = html.replace('<meta name="theme-color"', '<meta name="robots" content="noindex" />\n  <meta name="theme-color"', 1)
         assert "⟪" not in html and "‖" not in html and "{{" not in html, f"unresolved marker in {lang}"
-        out = ROOT / ("index.html" if lang == "fr" else "en.html")
+        out = ROOT / "nouveau" / ("index.html" if lang == "fr" else "en.html")
+        out.parent.mkdir(exist_ok=True)
         out.write_text(html)
         print("wrote", out.name, len(html), "bytes")
 

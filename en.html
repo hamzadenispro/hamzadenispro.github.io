@@ -4,646 +4,538 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hamza Denis — Portfolio</title>
-  <meta name="description" content="Hamza Denis, Business &amp; Marketing student (BUT Techniques de Commercialisation) in Colmar, France. Sales, digital marketing, communication." />
-  <meta name="theme-color" content="#050b1a" />
+  <meta name="description" content="Hamza Denis, third-year Business & Marketing student in Colmar, France. Sales, digital marketing, communication. Looking for an internship from March to June 2027." />
+  <meta name="theme-color" content="#F3EFE6" />
   <meta property="og:title" content="Hamza Denis — Portfolio" />
-  <meta property="og:description" content="Business &amp; Marketing student in Colmar, France. Sales, digital marketing, communication." />
+  <meta property="og:description" content="Business & Marketing student in Colmar, France. Looking for an internship, March → June 2027." />
   <meta property="og:image" content="https://hamzadenispro.github.io/assets/img/og-image.jpg" />
   <meta property="og:url" content="https://hamzadenispro.github.io/en.html" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_GB" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://hamzadenispro.github.io/en.html" />
-  <link rel="alternate" hreflang="fr" href="index.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1630'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%239cc3ff'%3EHD%3C/text%3E%3C/svg%3E" />
+  <link rel="alternate" hreflang="fr" href="./" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230D1B2A'/%3E%3Ccircle cx='46' cy='46' r='7' fill='%23FF5B1F'/%3E%3Ctext x='29' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23F3EFE6'%3EH%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202611301846" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css?v=202612272223" />
 </head>
 <body class="is-loading">
+
+  <!-- Preloader -->
   <div class="loader" aria-hidden="true">
-    <div class="loader__inner">
-      <span class="loader__mono">hamza <em>denis</em></span>
-      <span class="loader__bar"><i></i></span>
-      <span class="loader__count">0</span>
-    </div>
+    <div class="loader__top"><span>Hamza Denis</span><span>Portfolio</span></div>
+    <div class="loader__count"><span data-loader-count>000</span></div>
+    <div class="loader__bar"><i></i></div>
   </div>
 
-  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label"></span></div></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
   <div class="grain" aria-hidden="true"></div>
-  <div class="progress" aria-hidden="true"></div>
 
-  <header class="nav">
-    <a href="#top" class="nav__logo" data-magnetic aria-label="Home"><span>hamza</span> <em>denis</em></a>
+  <!-- Navigation -->
+  <header class="nav" data-nav>
+    <a href="#top" class="nav__brand" aria-label="Home"><span class="nav__dot"></span>Hamza Denis</a>
     <nav class="nav__links" aria-label="Main navigation">
-      <a href="#profile">Profile</a>
-      <a href="#education">Education</a>
+      <a href="#profil">Profile</a>
+      <a href="#parcours">Education</a>
       <a href="#experience">Experience</a>
-      <a href="#work">Work</a>
-      <a href="#passions">Passions</a>
+      <a href="#projets">Work</a>
+      <a href="#competences">Skills</a>
     </nav>
     <div class="nav__right">
-      <a href="index.html" class="lang" hreflang="fr" lang="fr" aria-label="Version française">FR<span>/</span><b>EN</b></a>
-      <a href="#contact" class="btn btn--small" data-magnetic>Contact</a>
+      <a href="./" class="nav__lang" hreflang="fr" aria-label="Version française">FR / <b>EN</b></a>
+      <a href="#contact" class="pill pill--ink" data-magnetic>Get in touch</a>
+      <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>
-    <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </header>
+
   <div class="menu" aria-hidden="true" data-lenis-prevent>
-    <a href="#profile">Profile</a>
-    <a href="#education">Education</a>
-    <a href="#experience">Experience</a>
-    <a href="#work">Work</a>
-    <a href="#passions">Passions</a>
-    <a href="#contact">Contact</a>
-    <a href="index.html" class="menu__lang" hreflang="fr" lang="fr">Version française →</a>
+    <nav class="menu__links">
+      <a href="#profil"><small>01</small>Profile</a>
+      <a href="#parcours"><small>02</small>Education</a>
+      <a href="#experience"><small>03</small>Experience</a>
+      <a href="#projets"><small>04</small>Work</a>
+      <a href="#competences"><small>05</small>Skills</a>
+      <a href="#passions"><small>06</small>Passions</a>
+      <a href="#contact"><small>07</small>Contact</a>
+    </nav>
+    <a href="./" class="menu__lang" hreflang="fr">Version française →</a>
   </div>
 
   <main id="top">
-    <!-- ═════════════ HERO ═════════════ -->
-    <section class="hero">
-      <canvas class="hero__stars" aria-hidden="true"></canvas>
-      <div class="hero__aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-      <div class="hero__content">
-        <p class="hero__eyebrow reveal-up">
-          <span class="status">Looking for an internship · 15 Mar → 4 Jun 2027</span>
-          <span>3rd-year Business student · Colmar</span>
-        </p>
-        <h1 class="hero__title" aria-label="Hamza Denis">
-          <span class="line"><span class="split">Hamza</span></span>
-          <span class="line"><em class="hero__last">Denis</em></span>
-        </h1>
-        <p class="hero__role reveal-up">
-          <span class="hero__role-static">—</span>
-          <span class="rotator" data-roles="Sales & negotiation|Digital marketing|Communication|Customer relations"></span>
-        </p>
-        <p class="hero__tagline reveal-up">
-          Business &amp; Marketing student turning every customer interaction into concrete results&nbsp;— from in-store sales to Meta&nbsp;Ads campaigns.
-        </p>
-        <div class="hero__cta reveal-up">
-          <a href="#work" class="btn" data-magnetic>See my work <span class="arrow">→</span></a>
-          <a href="#contact" class="btn btn--ghost" data-magnetic>Get in touch</a>
-          <a href="#video" class="btn btn--ghost btn--video" data-magnetic data-play-video><span class="btn__dot"></span>Video CV · 1 min</a>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" data-theme="light">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__meta">
+        <span class="mono">Portfolio — 2026</span>
+        <span class="mono">Colmar, FR — <span data-clock>--:--</span></span>
+        <span class="status"><i></i>Available · internship 15.03 → 04.06.2027</span>
+      </div>
+
+      <h1 class="hero__name" aria-label="Hamza Denis">
+        <span class="hero__line"><span class="hero__word" data-letters>Hamza</span><span class="hero__pill" aria-hidden="true"><img src="assets/img/hamza.webp" alt="" width="1400" height="1400" /></span></span>
+        <span class="hero__line hero__line--right"><span class="hero__arrow" aria-hidden="true">↘</span><span class="hero__word" data-letters>Denis</span><span class="hero__stop" aria-hidden="true">.</span></span>
+      </h1>
+
+      <div class="hero__bottom">
+        <p class="hero__lead reveal">Third-year Business &amp; Marketing student. I turn every customer interaction into <strong>concrete results</strong>, from in-store sales to Meta Ads campaigns.</p>
+        <ol class="hero__roles reveal" data-roles>
+          <li><span>01</span>Sales &amp; negotiation</li>
+          <li><span>02</span>Digital marketing</li>
+          <li><span>03</span>Communication</li>
+          <li><span>04</span>Customer relations</li>
+        </ol>
+        <div class="hero__cta reveal">
+          <a href="#projets" class="pill pill--accent pill--lg" data-magnetic>See my work <span aria-hidden="true">↘</span></a>
+          <a href="#video" class="pill pill--line pill--lg" data-magnetic data-play-video><span class="pill__play" aria-hidden="true"></span>Video CV · 1 min</a>
         </div>
       </div>
-      <a href="#work" class="badge" aria-label="See my work" data-magnetic>
+
+      <a href="#contact" class="seal" aria-label="Contact me about an internship" data-magnetic>
         <svg viewBox="0 0 200 200" aria-hidden="true">
-          <defs><path id="badge-circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
-          <text><textPath href="#badge-circle">Portfolio · Hamza Denis · Business · Colmar ·</textPath></text>
+          <defs><path id="seal-path" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0" /></defs>
+          <text><textPath href="#seal-path">Internship · Mar → Jun 2027 · Colmar ·</textPath></text>
         </svg>
-        <span class="badge__core">↘</span>
+        <span class="seal__core">✺</span>
       </a>
-      <a href="#profile" class="hero__scroll" aria-label="Scroll to profile">
-        <span>Scroll</span><i></i>
-      </a>
+      <span class="hero__scroll mono" aria-hidden="true">(Scroll)</span>
     </section>
 
-    <!-- ═════════════ MANIFESTO ═════════════ -->
-    <section class="manifesto" aria-label="In one sentence">
-      <p class="manifesto__text" data-scrub>Every customer is a meeting, every sale is proof. <em>I turn fieldwork into concrete results.</em></p>
-    </section>
-
-    <!-- ═════════════ PROFILE ═════════════ -->
-    <section class="section about" id="profile">
-      <div class="section__head">
-        <span class="section__index">01</span>
-        <h2 class="section__label">Profile</h2>
-      </div>
-      <div class="about__grid">
-        <div class="about__visual reveal">
-          <div class="portrait" data-tilt>
-            <div class="portrait__inner">
-              <img src="assets/img/hamza.webp" alt="Portrait of Hamza Denis" width="1400" height="1400" />
-            </div>
-            <div class="portrait__ring"></div>
-            <span class="chip chip--1">20 years old</span>
-            <span class="chip chip--2">Colmar</span>
-            <span class="chip chip--3">Business student</span>
-            <span class="chip chip--4">FR · EN · Balkans</span>
-          </div>
-        </div>
-        <div class="about__text">
-          <h3 class="display reveal" data-words>A taste for the field, <em>a drive for results.</em></h3>
-          <div class="about__paras">
-            <p class="reveal">I'm 20, I live in Colmar, France, and I'm in the third year of a BUT Techniques de Commercialisation, a three-year Business &amp; Marketing degree, at IUT de Colmar (Université de Haute-Alsace), specialising in Business Development and Customer Relationship Management. I'm building skills in marketing, negotiation and communication through real projects, market research and professional role-plays.</p>
-            <p class="reveal">Alongside my studies, I work in the field: in-store sales, customer service, real-estate prospecting and running advertising campaigns. I'm fluent in <strong>French</strong> and the <strong>Balkan Slavic languages</strong> (Bosnian, Croatian, Serbian, Macedonian), with a good level of <strong>English</strong> and a basic knowledge of German.</p>
-            <p class="reveal about__search"><strong>I'm looking for a third-year sales internship from 15 March to 4 June 2027.</strong> <a href="#contact">Get in touch →</a></p>
-          </div>
-          <div class="stats">
-            <div class="stat reveal">
-              <div class="stat__value"><span>€</span><b data-count="10000">0</b><span>+</span></div>
-              <span class="stat__label">in revenue in a single week at Conforama</span>
-            </div>
-            <div class="stat reveal">
-              <div class="stat__value"><b data-count="7204">0</b></div>
-              <span class="stat__label">impressions for my Meta Ads campaign in 5 days</span>
-            </div>
-            <div class="stat reveal">
-              <div class="stat__value"><b data-count="6">0</b></div>
-              <span class="stat__label">qualified leads generated for Groupimmo</span>
-            </div>
-            <div class="stat reveal">
-              <div class="stat__value"><b data-count="1">0</b><span class="stat__pre">st</span></div>
-              <span class="stat__label">place in the CGR cinema menu sales challenge</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═════════════ CV VIDÉO ═════════════ -->
-    <section class="videocv" id="video" aria-label="Hamza Denis video CV">
-      <div class="videocv__text reveal">
-        <span class="videocv__kicker"><i></i>Video CV</span>
-        <h3 class="videocv__title">My profile <em>in 1 minute.</em></h3>
-        <p class="videocv__lead">Experience, skills, tools, languages: the essentials of my profile in a short animated video (in French).</p>
-      </div>
-      <div class="videocv__frame reveal" data-video>
-        <video preload="none" playsinline poster="assets/video/cv-video-poster.webp">
-          <source src="assets/video/cv-video.mp4" type="video/mp4" />
-        </video>
-        <button class="videocv__play" type="button" aria-label="Play the video">
-          <span class="videocv__btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
-          <span class="videocv__meta">Play the video<small>1 min · in French</small></span>
-        </button>
-      </div>
-    </section>
-
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span class="marquee__item">Sales</span><span class="marquee__item">Negotiation</span><span class="marquee__item">Digital marketing</span><span class="marquee__item">Meta Ads</span><span class="marquee__item">Communication</span><span class="marquee__item">Market research</span><span class="marquee__item">Customer relations</span><span class="marquee__item">Prospecting</span>
-        <span class="marquee__item">Sales</span><span class="marquee__item">Negotiation</span><span class="marquee__item">Digital marketing</span><span class="marquee__item">Meta Ads</span><span class="marquee__item">Communication</span><span class="marquee__item">Market research</span><span class="marquee__item">Customer relations</span><span class="marquee__item">Prospecting</span>
-      </div>
+    <!-- ═══════════ BANDES ═══════════ -->
+    <div class="bands" aria-hidden="true">
+      <div class="band band--accent"><div class="band__track" data-marquee="1">
+        <span>Sales</span><span>Negotiation</span><span>Digital marketing</span><span>Meta Ads</span><span>Communication</span><span>Customer relations</span><span>Prospecting</span><span>Market research</span>
+      </div></div>
+      <div class="band band--ink"><div class="band__track" data-marquee="-1">
+        <span>Available March → June 2027</span><span>BUT TC · IUT de Colmar</span><span>High-school diploma with honours</span><span>Colmar, Alsace</span>
+      </div></div>
     </div>
 
-    <div class="band band--light">
-    <!-- ═════════════ EDUCATION ═════════════ -->
-    <section class="section" id="education">
-      <div class="section__head">
-        <span class="section__index">02</span>
-        <h2 class="section__label">Education</h2>
+    <!-- ═══════════ PROFIL ═══════════ -->
+    <section class="section profile" id="profil" data-theme="light">
+      <header class="section__head reveal"><span class="mono">(01)</span><span class="mono">Profile</span></header>
+      <div class="profile__grid">
+        <p class="statement" data-scrub>I'm 20, I live in Colmar, France, and I'm in the third year of a Business &amp; Marketing degree. In-store sales, customer service, real-estate prospecting, ad campaigns: I learn in the field and always aim for concrete results.</p>
+        <figure class="portrait reveal" data-parallax>
+          <img src="assets/img/hamza.webp" alt="Portrait of Hamza Denis" width="1400" height="1400" loading="lazy" />
+          <figcaption class="mono"><span>Hamza Denis</span><span>Colmar — 2026</span></figcaption>
+        </figure>
       </div>
-      <h3 class="display reveal" data-words>Solid foundations, <em>a clear direction.</em></h3>
+      <dl class="facts">
+        <div class="fact reveal"><dt class="mono">Education</dt><dd>BUT TC, 3<sup>e</sup> year<small>IUT de Colmar</small></dd></div>
+        <div class="fact reveal"><dt class="mono">High school</dt><dd>STMG, with honours<small>Lycée Camille Sée</small></dd></div>
+        <div class="fact reveal"><dt class="mono">Languages</dt><dd>FR · Balkans · EN<small>+ basic German</small></dd></div>
+        <div class="fact fact--accent reveal"><dt class="mono">Looking for</dt><dd>Sales internship<small>15.03 → 04.06.2027</small></dd></div>
+      </dl>
+    </section>
+
+    <!-- ═══════════ CHIFFRES + VIDÉO (sombre) ═══════════ -->
+    <div class="dark" data-theme="dark">
+      <section class="section numbers" aria-labelledby="numbers-title">
+        <header class="section__head reveal"><span class="mono">(✺)</span><span class="mono" id="numbers-title">By the numbers</span></header>
+        <div class="numbers__grid">
+          <div class="num reveal"><b><span data-count="10000">0</span><small>€+</small></b><p>in revenue in a single week</p><span class="mono">Conforama</span></div>
+          <div class="num reveal"><b><span data-count="7204">0</span></b><p>impressions for my Meta Ads campaign in 5 days</p><span class="mono">Groupimmo</span></div>
+          <div class="num reveal"><b><span data-count="6">0</span></b><p>qualified leads generated in 4 days</p><span class="mono">Groupimmo</span></div>
+          <div class="num num--accent reveal"><b><span data-count="1">0</span><small>st</small></b><p>in the menu sales challenge, ahead of the whole team</p><span class="mono">CGR Cinémas</span></div>
+        </div>
+      </section>
+
+      <section class="section video" id="video" aria-labelledby="video-title">
+        <div class="video__text reveal">
+          <span class="mono video__kicker"><i></i>Video CV</span>
+          <h2 class="title" id="video-title">My CV in one minute.</h2>
+          <p>Experience, skills, tools, languages: the essentials of my profile in a short animated video (in French).</p>
+        </div>
+        <div class="video__frame reveal" data-video>
+          <video preload="none" playsinline poster="assets/video/cv-video-poster.webp">
+            <source src="assets/video/cv-video.mp4" type="video/mp4" />
+          </video>
+          <button class="video__play" type="button" aria-label="Play the video" data-cursor="Play">
+            <span class="video__btn" aria-hidden="true"></span>
+            <span class="video__meta">Play the video<small class="mono">1 min · in French</small></span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- ═══════════ PARCOURS ═══════════ -->
+    <section class="section education" id="parcours" data-theme="light">
+      <header class="section__head reveal"><span class="mono">(02)</span><span class="mono">Education</span></header>
+      <h2 class="title title--xl reveal" data-split>Education</h2>
       <div class="edu">
-        <article class="card edu__card reveal">
-          <div class="edu__top">
-            <span class="edu__years">2024 — 2027</span>
-            <span class="pill pill--live">3rd year</span>
+        <article class="edu__row reveal">
+          <span class="edu__years mono">2024 — 2027</span>
+          <div class="edu__main">
+            <h3>BUT Techniques de Commercialisation</h3>
+            <p class="edu__school">IUT de Colmar · Université de Haute-Alsace<br />Business Development &amp; Customer Relationship Management track</p>
+            <p class="edu__text">Marketing, negotiation and communication through real projects, market research and professional role-plays.</p>
+            <div class="edu__progress" data-start="2024-09-01" data-end="2027-06-30"><div class="edu__bar"><i></i></div><span class="mono edu__pct"></span></div>
           </div>
-          <h4 class="edu__title">BUT <em>Techniques de Commercialisation</em></h4>
-          <p class="edu__sub">Three-year Bachelor's in Business &amp; Marketing<br />IUT de Colmar · Université de Haute-Alsace · Business Development &amp; Customer Relationship Management track</p>
-          <p class="edu__text">Building skills in marketing, negotiation and communication through real projects, market research and professional role-plays.</p>
-          <div class="edu__progress" data-start="2024-09-01" data-end="2027-06-30">
-            <div class="edu__bar"><i></i></div>
-            <span class="edu__pct"></span>
-          </div>
+          <span class="tag tag--line">3rd year · in progress</span>
         </article>
-        <article class="card edu__card reveal">
-          <div class="edu__top">
-            <span class="edu__years">2021 — 2024</span>
-            <span class="pill">Completed</span>
+        <article class="edu__row reveal">
+          <span class="edu__years mono">2021 — 2024</span>
+          <div class="edu__main">
+            <h3>Baccalauréat STMG (French high-school diploma)</h3>
+            <p class="edu__school">Lycée Camille Sée, Colmar<br />Management &amp; Business track</p>
+            <p class="edu__text">A first understanding of how organisations, management and business work, completed with honours (mention Bien).</p>
           </div>
-          <h4 class="edu__title">Baccalauréat <em>STMG</em></h4>
-          <p class="edu__sub">French high-school diploma in Management &amp; Business<br />Lycée Camille Sée, Colmar</p>
-          <p class="edu__text">A first understanding of how organisations work, of management and business fundamentals, while learning teamwork and how to analyse real-world situations.</p>
+          <span class="tag tag--accent">With honours</span>
         </article>
       </div>
     </section>
 
-    <!-- ═════════════ TOOLS ═════════════ -->
-    <section class="section tools" id="tools">
-      <div class="section__head">
-        <span class="section__index">03</span>
-        <h2 class="section__label">Skills &amp; tools</h2>
+    <!-- ═══════════ EXPÉRIENCES ═══════════ -->
+    <section class="section experience" id="experience" data-theme="light">
+      <header class="section__head reveal"><span class="mono">(03)</span><span class="mono">Experience</span></header>
+      <div class="experience__intro">
+        <h2 class="title title--xl reveal" data-split>Experience</h2>
+        <p class="reveal">In the field, measurable results.</p>
       </div>
-      <h3 class="display reveal" data-words>My skills, <em>my tools.</em></h3>
-      <div class="skillsets">
-        <article class="card skillset reveal">
-          <h4>Sales &amp; customer relations</h4>
-          <ul class="tags"><li>Selling &amp; customer advice</li><li>Prospecting</li><li>Negotiation</li><li>Customer loyalty</li><li>Sales pitching</li><li>Upselling</li></ul>
-        </article>
-        <article class="card skillset reveal">
-          <h4>Marketing &amp; communication</h4>
-          <ul class="tags"><li>Sales materials</li><li>Digital communication</li><li>Social media</li><li>Content creation</li><li>Meta Ads</li><li>Market analysis</li></ul>
-        </article>
-      </div>
-      <p class="tools__head reveal">Tools I use</p>
-      <ul class="toolbox">
-          <li class="tool reveal" style="transition-delay:0ms"><span class="tool__icon"><img src="assets/logos/canva.svg" alt="" width="30" height="30" /></span><b>Canva</b><small>Posters, posts, catalogues</small></li>
-          <li class="tool reveal" style="transition-delay:60ms"><span class="tool__icon"><img src="assets/logos/meta.svg" alt="" width="30" height="30" /></span><b>Meta Ads</b><small>Ad campaigns</small></li>
-          <li class="tool reveal" style="transition-delay:120ms"><span class="tool__icon tool__icon--dark"><img src="assets/logos/capcut.svg" alt="" width="30" height="30" /></span><b>CapCut</b><small>Video editing</small></li>
-          <li class="tool reveal" style="transition-delay:180ms"><span class="tool__icon"><img src="assets/logos/word.svg" alt="" width="30" height="30" /></span><b>Word</b><small>Sales documents</small></li>
-          <li class="tool reveal" style="transition-delay:240ms"><span class="tool__icon"><img src="assets/logos/powerpoint.svg" alt="" width="30" height="30" /></span><b>PowerPoint</b><small>Presentations</small></li>
-          <li class="tool reveal" style="transition-delay:300ms"><span class="tool__icon"><img src="assets/logos/googleforms.svg" alt="" width="30" height="30" /></span><b>Google Forms</b><small>Surveys &amp; research</small></li>
-      </ul>
-    </section>
-    </div>
 
-    <!-- ═════════════ EXPERIENCE ═════════════ -->
-    <section class="section experience" id="experience">
-      <div class="section__head">
-        <span class="section__index">04</span>
-        <h2 class="section__label">Experience</h2>
-      </div>
-      <h3 class="display reveal" data-words>In the field, <em>measurable results.</em></h3>
-      <div class="timeline">
-        <div class="timeline__line"><i></i></div>
-
-        <article class="tl-item reveal">
-          <div class="tl-item__side">
-            <span class="tl-item__period">Oct 2025 — Present</span>
-            <div class="logo-tile"><img src="assets/img/logo-cgr.webp" alt="CGR Cinémas" loading="lazy" /></div>
+      <div class="stack" data-stack>
+        <article class="job job--ink" style="--i:0">
+          <div class="job__side">
+            <span class="job__num">01</span>
+            <span class="mono">Oct 2025 — present</span>
+            <span class="job__logo"><img src="assets/img/logo-cgr.webp" alt="CGR Cinémas" loading="lazy" /></span>
           </div>
-          <div class="tl-item__body">
-            <h4 class="tl-item__role">Front-of-house &amp; sales associate</h4>
-            <div class="tl-item__place">CGR Cinémas · Colmar · Student job</div>
-            <p class="tl-item__text">I won this position in a competition between all applicants, ranking on the podium for two of the three performance indicators, with two first places. Every day I sharpen my sales skills: selling menu deals, adapting my pitch to each type of customer and increasing the average basket.</p>
-            <ul class="tl-item__kpis">
-              <li><b>1<sup>st</sup></b> menu sales challenge</li>
-              <li><b>41.98%</b> menu rate · 1<sup>st</sup></li>
-              <li><b>€10.82</b> average basket · 1<sup>st</sup></li>
+          <div class="job__body">
+            <span class="mono job__place">CGR Cinémas · Colmar · Student job</span>
+            <h3>Front-of-house &amp; sales associate</h3>
+            <p>I won this position in a competition between all applicants, ranking on the podium for two of the three performance indicators, with two first places. Every day I sharpen my sales skills: selling menu deals, adapting my pitch to each customer and increasing the average basket.</p>
+            <ul class="kpis">
+              <li><b>1<sup>st</sup></b>menu sales challenge</li>
+              <li><b>41.98%</b>menu rate · 1<sup>st</sup></li>
+              <li><b>€10.82</b>average basket · 1<sup>st</sup></li>
             </ul>
           </div>
         </article>
 
-        <article class="tl-item reveal">
-          <div class="tl-item__side">
-            <span class="tl-item__period">April — June 2026</span>
-            <div class="logo-tile"><img src="assets/img/logo-groupimmo.webp" alt="Groupimmo Colmar" loading="lazy" /></div>
+        <article class="job job--sand" style="--i:1">
+          <div class="job__side">
+            <span class="job__num">02</span>
+            <span class="mono">April — June 2026</span>
+            <span class="job__logo"><img src="assets/img/logo-groupimmo.webp" alt="Groupimmo Colmar" loading="lazy" /></span>
           </div>
-          <div class="tl-item__body">
-            <h4 class="tl-item__role">Real-estate sales assistant intern</h4>
-            <div class="tl-item__place">Groupimmo Colmar · 8 weeks</div>
-            <p class="tl-item__text">Working alongside a real-estate advisor at the agency ranked no. 1 in Colmar on MeilleursAgents and Opinion System. Field prospecting, sales negotiation, property viewings, drafting exclusive mandates and creating marketing materials. I designed and launched the agency's very first Meta Ads campaign.</p>
-            <ul class="tl-item__kpis">
-              <li><b>7,200</b> impressions</li>
-              <li><b>6</b> qualified leads in 4 days</li>
+          <div class="job__body">
+            <span class="mono job__place">Groupimmo Colmar · Internship · 8 weeks</span>
+            <h3>Real-estate sales assistant</h3>
+            <p>Alongside a real-estate advisor at the agency ranked no. 1 in Colmar on MeilleursAgents and Opinion System. Field prospecting, sales negotiation, property viewings, exclusive mandates and marketing materials. I designed and launched the agency's very first Meta Ads campaign.</p>
+            <ul class="kpis">
+              <li><b>7,200</b>impressions</li>
+              <li><b>6</b>qualified leads in 4 days</li>
+              <li><b>1<sup>st</sup></b>Meta Ads campaign of the agency</li>
             </ul>
           </div>
         </article>
 
-        <article class="tl-item reveal">
-          <div class="tl-item__side">
-            <span class="tl-item__period">August 2025</span>
-            <div class="logo-tile logo-tile--wide"><img src="assets/img/logo-mdm.webp" alt="Maisons du Monde" loading="lazy" /></div>
+        <article class="job job--ink" style="--i:2">
+          <div class="job__side">
+            <span class="job__num">03</span>
+            <span class="mono">August 2025</span>
+            <span class="job__logo"><img src="assets/img/logo-mdm.webp" alt="Maisons du Monde" loading="lazy" /></span>
           </div>
-          <div class="tl-item__body">
-            <h4 class="tl-item__role">Sales associate</h4>
-            <div class="tl-item__place">Maisons du Monde · Summer 2025</div>
-            <p class="tl-item__text">Customer advice, sales techniques and product merchandising. I adapted to different customer profiles by offering tailored solutions, helping to raise the average basket while ensuring a high-quality customer experience.</p>
+          <div class="job__body">
+            <span class="mono job__place">Maisons du Monde · Summer 2025</span>
+            <h3>Sales associate</h3>
+            <p>Customer advice, sales techniques and product merchandising. I adapted to different customer profiles with tailored solutions, helping to raise the average basket while ensuring a high-quality customer experience.</p>
           </div>
         </article>
 
-        <article class="tl-item reveal">
-          <div class="tl-item__side">
-            <span class="tl-item__period">February 2025</span>
-            <div class="logo-tile logo-tile--wide"><img src="assets/img/logo-conforama.webp" alt="Conforama" loading="lazy" /></div>
+        <article class="job job--sand" style="--i:3">
+          <div class="job__side">
+            <span class="job__num">04</span>
+            <span class="mono">February 2025</span>
+            <span class="job__logo"><img src="assets/img/logo-conforama.webp" alt="Conforama" loading="lazy" /></span>
           </div>
-          <div class="tl-item__body">
-            <h4 class="tl-item__role">Home-appliance sales intern</h4>
-            <div class="tl-item__place">Conforama</div>
-            <p class="tl-item__text">In my best week I generated more than €10,000 in revenue, a performance on par with, or better than, an experienced salesperson. Advising customers, closing sales and increasing the average basket while adapting to each customer's needs.</p>
-            <ul class="tl-item__kpis">
-              <li><b>€10,000+</b> revenue in one week</li>
+          <div class="job__body">
+            <span class="mono job__place">Conforama · Internship</span>
+            <h3>Home-appliance sales intern</h3>
+            <p>In my best week I generated more than €10,000 in revenue, on par with or better than an experienced salesperson. Advising customers, closing sales and increasing the average basket while adapting to each customer's needs.</p>
+            <ul class="kpis">
+              <li><b>€10,000+</b>revenue in one week</li>
             </ul>
           </div>
         </article>
       </div>
-    </section>
 
-    <!-- ═════════════ WORK ═════════════ -->
-    <section class="section projects" id="work">
-      <div class="section__head">
-        <span class="section__index">05</span>
-        <h2 class="section__label">Work</h2>
-      </div>
-      <div class="projects__head">
-        <h3 class="display reveal" data-words>A selection <em>of my projects.</em></h3>
-        <div class="filters reveal" role="tablist" aria-label="Filter projects">
-          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-          <button class="filter" data-filter="com" role="tab" aria-selected="false">Communication</button>
-          <button class="filter" data-filter="mkt" role="tab" aria-selected="false">Marketing</button>
-          <button class="filter" data-filter="digital" role="tab" aria-selected="false">Digital</button>
-          <button class="filter" data-filter="vente" role="tab" aria-selected="false">Sales</button>
+      <div class="trust reveal">
+        <span class="mono">They trusted me</span>
+        <div class="trust__row" data-marquee="1">
+          <span><img src="assets/img/logo-cgr.webp" alt="CGR Cinémas" /></span><span><img src="assets/img/logo-groupimmo.webp" alt="Groupimmo" /></span><span><img src="assets/img/logo-mdm.webp" alt="Maisons du Monde" /></span><span><img src="assets/img/logo-conforama.webp" alt="Conforama" /></span>
+          <span aria-hidden="true"><img src="assets/img/logo-cgr.webp" alt="" /></span><span aria-hidden="true"><img src="assets/img/logo-groupimmo.webp" alt="" /></span><span aria-hidden="true"><img src="assets/img/logo-mdm.webp" alt="" /></span><span aria-hidden="true"><img src="assets/img/logo-conforama.webp" alt="" /></span>
         </div>
       </div>
+    </section>
 
-      <div class="projects__grid">
-        <!-- Meta Ads -->
-        <article class="card project project--wide reveal" data-cat="digital" tabindex="0" data-tilt data-cursor="View">
-          <div class="project__media project__media--chart">
-            <div class="dash">
-              <div class="dash__head"><span class="dash__live"></span>Meta Ads campaign · Groupimmo<small>5 days · 2 ads</small></div>
-              <div class="dash__kpis">
-                <div><b data-count="7204">0</b><span>Impressions</span></div>
-                <div><b data-count="4563">0</b><span>People reached</span></div>
-                <div class="is-key"><b data-count="6">0</b><span>Qualified leads</span></div>
+    <!-- ═══════════ PROJETS (défilement horizontal) ═══════════ -->
+    <section class="work" id="projets" data-theme="dark" data-hscroll>
+      <div class="work__sticky">
+        <header class="work__head">
+          <div>
+            <span class="mono">(04) — Work</span>
+            <h2 class="title title--xl">Work</h2>
+          </div>
+          <p>Five projects, from the field to digital. Click a project for the details.</p>
+        </header>
+        <div class="work__track" data-track>
+
+          <article class="proj" data-detail="meta" tabindex="0" data-cursor="View">
+            <div class="proj__media proj__media--dash">
+              <div class="dash">
+                <div class="dash__head"><span class="dash__live"></span>Meta Ads · Groupimmo<small class="mono">5 days · 2 ads</small></div>
+                <div class="dash__kpis">
+                  <div><b data-count="7204">0</b><span>Impressions</span></div>
+                  <div><b data-count="4563">0</b><span>People reached</span></div>
+                  <div class="is-key"><b data-count="6">0</b><span>Qualified leads</span></div>
+                </div>
+                <div class="dash__funnel">
+                  <div class="fbar" style="--v:1"><span>Impressions</span><i></i></div>
+                  <div class="fbar" style="--v:0.6334"><span>Reach</span><i></i></div>
+                </div>
               </div>
-              <div class="dash__funnel">
-                <div class="fbar" style="--v:1"><span>Impressions</span><i></i></div>
-                <div class="fbar" style="--v:0.6334"><span>Reach</span><i></i></div>
-              </div>
             </div>
-          </div>
-          <div class="project__body">
-            <div class="project__meta"><span>Digital marketing</span><span>2026</span></div>
-            <h4 class="project__title">Meta Ads campaign · Groupimmo<span class="project__arrow">→</span></h4>
-            <p class="project__text">The agency's very first advertising campaign, run end to end: strategy, targeting, creative and optimisation.</p>
-            <ul class="tags"><li>7,204 impressions</li><li>4,563 people reached</li><li>6 leads</li></ul>
-          </div>
-          <template class="project__detail">
-            <p class="lb__kicker">Digital marketing · Groupimmo Colmar</p>
-            <h3 class="lb__title">Building and running a full <em>Meta Ads</em> campaign</h3>
-            <div class="lb__stats">
-              <div><b>7,204</b><span>impressions</span></div>
-              <div><b>4,563</b><span>people reached</span></div>
-              <div><b>6</b><span>qualified leads</span></div>
-              <div><b>5 days</b><span>of delivery</span></div>
+            <div class="proj__body">
+              <div class="proj__meta mono"><span>01 / 05</span><span>Digital marketing · 2026</span></div>
+              <h3>Meta Ads campaign</h3>
+              <p>Groupimmo's very first ad campaign, run end to end.</p>
+              <span class="proj__more">View details <i>+</i></span>
             </div>
-            <p>During my internship at Groupimmo, I had the opportunity to create and fully manage the company's first Meta Ads advertising campaign.</p>
-            <p>From ad strategy to launch, I handled the entire project: campaign design, audience targeting, ad creative and performance optimisation.</p>
-            <p>This strategy brought in 6 qualified leads within a few days, an excellent result in the real-estate sector. The project shows my ability to run a campaign end to end, analyse its performance and deliver concrete results fast.</p>
-            <div class="lb__gallery"><img src="assets/img/mkt-meta-ads.webp" alt="Meta Ads dashboard" loading="lazy" /></div>
-          </template>
-        </article>
+          </article>
 
-        <!-- Lanméa -->
-        <article class="card project reveal" data-cat="mkt" tabindex="0" data-tilt data-cursor="View">
-          <div class="project__media project__media--soft">
-            <img src="assets/img/mkt-lanmea.webp" alt="Lanméa soaps made from sargassum seaweed" loading="lazy" />
-          </div>
-          <div class="project__body">
-            <div class="project__meta"><span>Marketing · Market research</span><span>24-hour challenge</span></div>
-            <h4 class="project__title">Lanméa, seaweed soaps<span class="project__arrow">→</span></h4>
-            <p class="project__text">Creating a company in under 24 hours around an eco-friendly product: soaps made from sargassum seaweed.</p>
-            <ul class="tags"><li>115 respondents</li><li>Survey</li><li>Launch plan</li></ul>
-          </div>
-          <template class="project__detail">
-            <p class="lb__kicker">Marketing · Market analysis</p>
-            <h3 class="lb__title">Lanméa, <em>soaps made from sargassum seaweed</em></h3>
-            <p>This project was part of a group challenge: create a company in under 24 hours while meeting set criteria, including developing an eco-friendly product that is useful for the environment.</p>
-            <p>My team and I chose to design soaps made from sargassum, a seaweed that harms marine ecosystems when it proliferates.</p>
-            <p>I designed and distributed a survey, then built the statistical tables to measure consumer interest. The results allowed us to validate the product's potential with the public.</p>
-            <p>The project was ready to become real: points of sale identified, manufacturing labs found and every commercialisation step mapped out. Everything was set for launch.</p>
-            <div class="lb__gallery lb__gallery--3">
-              <img src="assets/img/mkt-lanmea.webp" alt="Lanméa soap visual" loading="lazy" class="on-light" />
-              <img src="assets/img/mkt-etude-1.webp" alt="Market research results (1)" loading="lazy" />
-              <img src="assets/img/mkt-etude-2.webp" alt="Market research results (2)" loading="lazy" />
+          <article class="proj" data-detail="ventes" tabindex="0" data-cursor="View">
+            <div class="proj__media proj__media--chart">
+              <figure class="chart" aria-label="Menu sales challenge ranking"><figcaption class="chart__title mono">Menu sales challenge · CGR · 22–24 March</figcaption><ol class="bars"><li class="bar is-me" style="--v:0.9525" tabindex="0" data-tip="37 menus out of 97 sales"><span class="bar__name">Denis (me)</span><span class="bar__track"><i></i></span><span class="bar__val">38.1%</span></li><li class="bar" style="--v:0.8175" tabindex="0" data-tip="17 menus out of 52 sales"><span class="bar__name">Matthew*</span><span class="bar__track"><i></i></span><span class="bar__val">32.7%</span></li><li class="bar" style="--v:0.7825" tabindex="0" data-tip="56 menus out of 179 sales"><span class="bar__name">Iklima</span><span class="bar__track"><i></i></span><span class="bar__val">31.3%</span></li><li class="bar" style="--v:0.6625" tabindex="0" data-tip="13 menus out of 49 sales"><span class="bar__name">Moea</span><span class="bar__track"><i></i></span><span class="bar__val">26.5%</span></li><li class="bar" style="--v:0.6000" tabindex="0" data-tip="25 menus out of 104 sales"><span class="bar__name">Thibaut F.</span><span class="bar__track"><i></i></span><span class="bar__val">24%</span></li><li class="bar" style="--v:0.4900" tabindex="0" data-tip="10 menus out of 51 sales"><span class="bar__name">Lena</span><span class="bar__track"><i></i></span><span class="bar__val">19.6%</span></li><li class="bar" style="--v:0.4250" tabindex="0" data-tip="69 menus out of 406 sales"><span class="bar__name">Borne</span><span class="bar__track"><i></i></span><span class="bar__val">17%</span></li><li class="bar" style="--v:0.3725" tabindex="0" data-tip="7 menus out of 47 sales"><span class="bar__name">Kassandre</span><span class="bar__track"><i></i></span><span class="bar__val">14.9%</span></li></ol><p class="chart__note mono">Share of menus in total sales · * manager, not competing</p></figure>
             </div>
-          </template>
-        </article>
+            <div class="proj__body">
+              <div class="proj__meta mono"><span>02 / 05</span><span>Sales · 2025 — 2026</span></div>
+              <h3>My sales numbers</h3>
+              <p>1<sup>st</sup> in the CGR menu sales challenge, no. 1 for menu rate and average basket.</p>
+              <span class="proj__more">View details <i>+</i></span>
+            </div>
+          </article>
 
-        <!-- Public speaking contest -->
-        <article class="card project reveal" data-cat="com" tabindex="0" data-tilt data-cursor="View">
-          <div class="project__media project__media--duo project__media--single">
-            <img src="assets/img/com-eloquence-j1.webp" alt="Public speaking contest reminder poster" loading="lazy" />
-          </div>
-          <div class="project__body">
-            <div class="project__meta"><span>Communication · Events</span><span>University</span></div>
-            <h4 class="project__title">Public speaking contest<span class="project__arrow">→</span></h4>
-            <p class="project__text">Posters for an event I co-organised, shared on social media and around the university.</p>
-            <ul class="tags"><li>Posters</li><li>QR code</li><li>Social media</li></ul>
-          </div>
-          <template class="project__detail">
-            <p class="lb__kicker">Communication · Events</p>
-            <h3 class="lb__title">Posters for the <em>public speaking contest</em></h3>
-            <p>I created the posters to promote an event I co-organised, with clear, attractive and informative visuals to communicate effectively with the audience.</p>
-            <p>The posters were shared on social media to reach a broad, targeted audience, and displayed around the university to maximise visibility among students.</p>
-            <p>I added a QR code to make information and registration easy: a way to improve the user experience and turn prospects into participants.</p>
-            <div class="lb__gallery">
-              <img src="assets/img/com-eloquence-j1.webp" alt="Reminder poster" loading="lazy" />
+          <article class="proj" data-detail="lanmea" tabindex="0" data-cursor="View">
+            <div class="proj__media proj__media--soft"><img src="assets/img/mkt-lanmea.webp" alt="Lanméa soaps made from sargassum seaweed" loading="lazy" /></div>
+            <div class="proj__body">
+              <div class="proj__meta mono"><span>03 / 05</span><span>Marketing · 24-hour challenge</span></div>
+              <h3>Lanméa, seaweed soaps</h3>
+              <p>Creating a company in 24 hours around an eco-friendly product, with a 115-respondent market study.</p>
+              <span class="proj__more">View details <i>+</i></span>
             </div>
-          </template>
-        </article>
+          </article>
 
-        <!-- Instagram -->
-        <article class="card project project--wide reveal" data-cat="com" tabindex="0" data-tilt data-cursor="View">
-          <div class="project__media project__media--duo">
-            <img src="assets/img/com-noel.webp" alt="Instagram post about the Colmar Christmas market" loading="lazy" />
-            <img src="assets/img/com-concours.webp" alt="Instagram giveaway post" loading="lazy" />
-          </div>
-          <div class="project__body">
-            <div class="project__meta"><span>Communication · Social media</span><span>Internship</span></div>
-            <h4 class="project__title">Instagram posts<span class="project__arrow">→</span></h4>
-            <p class="project__text">A post for the Colmar Christmas market and a giveaway run in partnership with a local pizzeria.</p>
-            <ul class="tags"><li>Instagram</li><li>Giveaway</li><li>Local partnership</li></ul>
-          </div>
-          <template class="project__detail">
-            <p class="lb__kicker">Communication · Social media</p>
-            <h3 class="lb__title">Two <em>Instagram</em> posts</h3>
-            <p><strong>Colmar, the magic of Christmas.</strong> A post designed to showcase the Colmar Christmas market. I worked on how appealing the content was, the choice of images and a punchy message to catch the target audience's attention.</p>
-            <p><strong>Giveaway.</strong> My internship supervisor, a sales agent in the Hohwald area, set up a partnership with a local pizzeria. The idea: give away a gift voucher and a bottle of rosé. In return, the pizzeria gained visibility and new customers, and promoted my supervisor's business to its own clientele.</p>
-            <p>I designed this giveaway to grow the Instagram account's visibility. Result: around twenty new followers, a very good outcome for a recently created account.</p>
-            <div class="lb__gallery lb__gallery--2">
-              <img src="assets/img/com-noel.webp" alt="Colmar Christmas market post" loading="lazy" />
-              <img src="assets/img/com-concours.webp" alt="Giveaway post" loading="lazy" />
+          <article class="proj" data-detail="insta" tabindex="0" data-cursor="View">
+            <div class="proj__media proj__media--duo">
+              <img src="assets/img/com-noel.webp" alt="Instagram post about the Colmar Christmas market" loading="lazy" />
+              <img src="assets/img/com-concours.webp" alt="Instagram giveaway post" loading="lazy" />
             </div>
-          </template>
-        </article>
+            <div class="proj__body">
+              <div class="proj__meta mono"><span>04 / 05</span><span>Communication · Internship</span></div>
+              <h3>Instagram posts</h3>
+              <p>A post for the Colmar Christmas market and a giveaway with a local pizzeria.</p>
+              <span class="proj__more">View details <i>+</i></span>
+            </div>
+          </article>
 
+          <article class="proj" data-detail="eloquence" tabindex="0" data-cursor="View">
+            <div class="proj__media proj__media--poster"><img src="assets/img/com-eloquence-j1.webp" alt="Public speaking contest poster" loading="lazy" /></div>
+            <div class="proj__body">
+              <div class="proj__meta mono"><span>05 / 05</span><span>Communication · Events</span></div>
+              <h3>Public speaking contest</h3>
+              <p>Posters for an event I co-organised, shared on social media and around the university.</p>
+              <span class="proj__more">View details <i>+</i></span>
+            </div>
+          </article>
 
-        <!-- Sales performance -->
-        <article class="card project project--wide reveal" data-cat="vente" tabindex="0" data-tilt data-cursor="View">
-          <div class="project__media project__media--chart">
-      <figure class="chart" aria-label="Menu sales challenge ranking">
-        <figcaption class="chart__title">Menu sales challenge · CGR · 22–24 March</figcaption>
-        <ol class="bars">
-          <li class="bar is-me" style="--v:0.9525" tabindex="0" data-tip="37 menus out of 97 sales"><span class="bar__name">Denis (me)</span><span class="bar__track"><i></i></span><span class="bar__val">38.1%</span></li>
-          <li class="bar" style="--v:0.8175" tabindex="0" data-tip="17 menus out of 52 sales"><span class="bar__name">Matthew*</span><span class="bar__track"><i></i></span><span class="bar__val">32.7%</span></li>
-          <li class="bar" style="--v:0.7825" tabindex="0" data-tip="56 menus out of 179 sales"><span class="bar__name">Iklima</span><span class="bar__track"><i></i></span><span class="bar__val">31.3%</span></li>
-          <li class="bar" style="--v:0.6625" tabindex="0" data-tip="13 menus out of 49 sales"><span class="bar__name">Moea</span><span class="bar__track"><i></i></span><span class="bar__val">26.5%</span></li>
-          <li class="bar" style="--v:0.6000" tabindex="0" data-tip="25 menus out of 104 sales"><span class="bar__name">Thibaut F.</span><span class="bar__track"><i></i></span><span class="bar__val">24%</span></li>
-          <li class="bar" style="--v:0.4900" tabindex="0" data-tip="10 menus out of 51 sales"><span class="bar__name">Lena</span><span class="bar__track"><i></i></span><span class="bar__val">19.6%</span></li>
-          <li class="bar" style="--v:0.4250" tabindex="0" data-tip="69 menus out of 406 sales"><span class="bar__name">Borne</span><span class="bar__track"><i></i></span><span class="bar__val">17%</span></li>
-          <li class="bar" style="--v:0.3725" tabindex="0" data-tip="7 menus out of 47 sales"><span class="bar__name">Kassandre</span><span class="bar__track"><i></i></span><span class="bar__val">14.9%</span></li>
-        </ol>
-        <p class="chart__note">Share of menus in total sales · * manager, not competing</p>
-      </figure>
-          </div>
-          <div class="project__body">
-            <div class="project__meta"><span>Sales · Performance</span><span>2025 — 2026</span></div>
-            <h4 class="project__title">My sales numbers<span class="project__arrow">→</span></h4>
-            <p class="project__text">Winner of the CGR menu sales challenge, no. 1 for menu rate and average basket, €10,000+ in revenue in one week at Conforama.</p>
-            <ul class="tags"><li>CGR</li><li>Conforama</li><li>Maisons du Monde</li></ul>
-          </div>
-          <template class="project__detail">
-            <p class="lb__kicker">Sales · Performance</p>
-            <h3 class="lb__title">Results <em>that speak for themselves</em></h3>
-            <div class="lb__stats">
-              <div><b>41.98%</b><span>menu rate · 1<sup>st</sup></span></div>
-              <div><b>€10.82</b><span>average basket · 1<sup>st</sup></span></div>
-              <div><b>38.1%</b><span>menu challenge · 1<sup>st</sup></span></div>
-              <div><b>€10,000+</b><span>revenue in one week</span></div>
-            </div>
-            <div class="lb__chart">
-      <figure class="chart" aria-label="Menu sales challenge ranking">
-        <figcaption class="chart__title">Menu sales challenge · CGR · 22–24 March</figcaption>
-        <ol class="bars">
-          <li class="bar is-me" style="--v:0.9525" tabindex="0" data-tip="37 menus out of 97 sales"><span class="bar__name">Denis (me)</span><span class="bar__track"><i></i></span><span class="bar__val">38.1%</span></li>
-          <li class="bar" style="--v:0.8175" tabindex="0" data-tip="17 menus out of 52 sales"><span class="bar__name">Matthew*</span><span class="bar__track"><i></i></span><span class="bar__val">32.7%</span></li>
-          <li class="bar" style="--v:0.7825" tabindex="0" data-tip="56 menus out of 179 sales"><span class="bar__name">Iklima</span><span class="bar__track"><i></i></span><span class="bar__val">31.3%</span></li>
-          <li class="bar" style="--v:0.6625" tabindex="0" data-tip="13 menus out of 49 sales"><span class="bar__name">Moea</span><span class="bar__track"><i></i></span><span class="bar__val">26.5%</span></li>
-          <li class="bar" style="--v:0.6000" tabindex="0" data-tip="25 menus out of 104 sales"><span class="bar__name">Thibaut F.</span><span class="bar__track"><i></i></span><span class="bar__val">24%</span></li>
-          <li class="bar" style="--v:0.4900" tabindex="0" data-tip="10 menus out of 51 sales"><span class="bar__name">Lena</span><span class="bar__track"><i></i></span><span class="bar__val">19.6%</span></li>
-          <li class="bar" style="--v:0.4250" tabindex="0" data-tip="69 menus out of 406 sales"><span class="bar__name">Borne</span><span class="bar__track"><i></i></span><span class="bar__val">17%</span></li>
-          <li class="bar" style="--v:0.3725" tabindex="0" data-tip="7 menus out of 47 sales"><span class="bar__name">Kassandre</span><span class="bar__track"><i></i></span><span class="bar__val">14.9%</span></li>
-        </ol>
-        <p class="chart__note">Share of menus in total sales · * manager, not competing</p>
-      </figure>
-            </div>
-            <p><strong>CGR Colmar.</strong> I rank first in two of the three categories: menu sales rate and average basket. This student job helps me develop my skills in customer relations, advice, upselling and customer satisfaction.</p>
-            <p><strong>Menu sales challenge.</strong> From 22 to 24 March, a contest was held between the cinema's sales staff. I finished first with a 38.1% menu sales rate, ahead of the whole team, manager included.</p>
-            <blockquote class="lb__quote">
-              <p>“Here are the sales results for the two menus from 22 to 24 March. Well done to Iklima and Denis for their excellent work!”</p>
-              <cite>Message from CGR Colmar management (translated)</cite>
-            </blockquote>
-            <p><strong>Maisons du Monde.</strong> As a summer sales associate, I strengthened my skills in customer advice, product merchandising and sales techniques in a demanding environment.</p>
-            <p><strong>Conforama.</strong> In my best week as an intern, I generated more than €10,000 in revenue, meeting and even exceeding my targets.</p>
-            <p class="lb__sub">The original tables</p>
-            <div class="lb__gallery lb__gallery--3">
-              <img src="assets/img/vente-cgr-kpi.webp" alt="CGR sales indicator ranking" loading="lazy" />
-              <img src="assets/img/vente-cgr-menus.webp" alt="CGR menu sales results" loading="lazy" />
-              <img src="assets/img/vente-badge-mdm.webp" alt="Maisons du Monde sales badge" loading="lazy" class="on-light" />
-            </div>
-          </template>
-        </article>
+        </div>
+        <div class="work__progress" aria-hidden="true"><i data-progress></i></div>
       </div>
     </section>
 
-    <!-- ═════════════ PASSIONS ═════════════ -->
-    <section class="section" id="passions">
-      <div class="section__head">
-        <span class="section__index">06</span>
-        <h2 class="section__label">About me</h2>
+    <!-- ═══════════ COMPÉTENCES ═══════════ -->
+    <section class="section skills" id="competences" data-theme="light">
+      <header class="section__head reveal"><span class="mono">(05)</span><span class="mono">Skills</span></header>
+      <h2 class="title title--xl reveal" data-split>Skills</h2>
+      <div class="skills__cols">
+        <div class="skills__col reveal">
+          <h3 class="mono">Sales &amp; customer relations</h3>
+          <ul class="list"><li>Selling &amp; customer advice</li><li>Prospecting</li><li>Negotiation</li><li>Customer loyalty</li><li>Sales pitching</li><li>Upselling</li></ul>
+        </div>
+        <div class="skills__col reveal">
+          <h3 class="mono">Marketing &amp; communication</h3>
+          <ul class="list"><li>Sales materials</li><li>Digital communication</li><li>Social media</li><li>Content creation</li><li>Meta Ads</li><li>Market analysis</li></ul>
+        </div>
+        <div class="skills__col reveal">
+          <h3 class="mono">Languages</h3>
+          <ul class="langs">
+            <li><span>French</span><span class="lvl" style="--l:5"><i></i><i></i><i></i><i></i><i></i></span><small class="mono">Fluent</small></li>
+            <li><span>Balkan Slavic languages<em class="langs__sub">Bosnian, Croatian, Serbian, Macedonian</em></span><span class="lvl" style="--l:5"><i></i><i></i><i></i><i></i><i></i></span><small class="mono">Fluent</small></li>
+            <li><span>English</span><span class="lvl" style="--l:4"><i></i><i></i><i></i><i></i><i></i></span><small class="mono">Good level</small></li>
+            <li><span>German</span><span class="lvl" style="--l:2"><i></i><i></i><i></i><i></i><i></i></span><small class="mono">Basics</small></li>
+          </ul>
+        </div>
       </div>
-      <h3 class="display reveal" data-words>What keeps me <em>moving forward.</em></h3>
+      <div class="tools reveal">
+        <h3 class="mono">Tools I use</h3>
+        <ul class="tools__grid">
+          <li><span class="tools__logo"><img src="assets/logos/canva.svg" alt="" /></span><b>Canva</b><small>Posters, posts, visuals</small></li>
+          <li><span class="tools__logo"><img src="assets/logos/meta.svg" alt="" /></span><b>Meta Ads</b><small>Ad campaigns</small></li>
+          <li><span class="tools__logo tools__logo--dark"><img src="assets/logos/capcut.svg" alt="" /></span><b>CapCut</b><small>Video editing</small></li>
+          <li><span class="tools__logo"><img src="assets/logos/word.svg" alt="" /></span><b>Word</b><small>Sales documents</small></li>
+          <li><span class="tools__logo"><img src="assets/logos/powerpoint.svg" alt="" /></span><b>PowerPoint</b><small>Presentations</small></li>
+          <li><span class="tools__logo"><img src="assets/logos/googleforms.svg" alt="" /></span><b>Google Forms</b><small>Surveys, research</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════ PASSIONS ═══════════ -->
+    <section class="section passions" id="passions" data-theme="light">
+      <header class="section__head reveal"><span class="mono">(06)</span><span class="mono">About me</span></header>
+      <h2 class="title title--xl reveal" data-split>Outside work</h2>
       <div class="bento">
-        <article class="passion passion--kosovo reveal">
+        <article class="passion passion--a reveal" tabindex="0">
           <img src="assets/img/passion-kosovo.webp" alt="Prizren, Kosovo" loading="lazy" />
-          <div class="passion__body">
-            <span class="passion__tag">Roots</span>
-            <h4>Kosovo</h4>
-            <p>I was born in Kosovo and grew up there until the age of 6. In 2012, I moved to France.</p>
-          </div>
+          <div class="passion__body"><span class="mono">Roots</span><h3>Kosovo</h3><p>I was born in Kosovo and grew up there until the age of 6. In 2012, I moved to France.</p></div>
         </article>
-        <article class="passion passion--auto reveal">
+        <article class="passion passion--b reveal" tabindex="0">
           <img src="assets/img/passion-auto.webp" alt="Race cars at night" loading="lazy" />
-          <div class="passion__body">
-            <span class="passion__tag">Passion</span>
-            <h4>Cars</h4>
-            <p>I've been passionate about cars since I was very young, an interest that still guides my path today.</p>
-          </div>
+          <div class="passion__body"><span class="mono">Passion</span><h3>Cars</h3><p>A passion since I was very young, and an interest that still guides my path today.</p></div>
         </article>
-        <article class="passion passion--nature reveal">
+        <article class="passion passion--c reveal" tabindex="0">
           <img src="assets/img/passion-nature.webp" alt="Mountain landscape" loading="lazy" />
-          <div class="passion__body">
-            <span class="passion__tag">Recharge</span>
-            <h4>Nature</h4>
-            <p>A true refuge. Taking in the landscapes or listening to the sounds around me helps me refocus, step back and recharge.</p>
-          </div>
+          <div class="passion__body"><span class="mono">Recharge</span><h3>Nature</h3><p>A true refuge to refocus, step back and recharge.</p></div>
         </article>
-        <article class="passion passion--sport reveal">
+        <article class="passion passion--d reveal" tabindex="0">
           <img src="assets/img/passion-sport.webp" alt="Running by a lake" loading="lazy" />
-          <div class="passion__body">
-            <span class="passion__tag">Discipline</span>
-            <h4>Sport</h4>
-            <p>I lost a lot of weight and came a long way. Today: weight training, running and football.</p>
-          </div>
+          <div class="passion__body"><span class="mono">Discipline</span><h3>Sport</h3><p>I lost a lot of weight and came a long way. Today: weight training, running and football.</p></div>
         </article>
       </div>
-      <div class="photo reveal">
-        <div class="photo__text">
-          <span class="passion__tag">Photography</span>
-          <h4 class="photo__title">My <em>photos.</em></h4>
-          <p>I enjoy photographing the beautiful landscapes I come across, on my travels and close to home. A few of my favourite shots.</p>
-          <button class="btn btn--ghost photo__open" type="button" data-shot="0">Open the gallery <span class="arrow">→</span></button>
-          <small class="photo__count">6 photos · taken by me</small>
+
+      <div class="photos">
+        <div class="photos__head reveal">
+          <h3 class="title">My photos</h3>
+          <p>I enjoy photographing the beautiful landscapes I come across, on my travels and close to home.</p>
         </div>
-        <div class="photo__strip">
-          <button class="shot" type="button" data-shot="0" data-cursor="View" style="--d:0ms">
-            <img src="assets/img/photos/novalja-thumb.webp" alt="Sunset over the bay in Novalja" loading="lazy" />
-            <span class="shot__place">Novalja, Croatia</span>
-          </button>
-          <button class="shot" type="button" data-shot="1" data-cursor="View" style="--d:70ms">
-            <img src="assets/img/photos/paris-thumb.webp" alt="Paris at blue hour, with the Eiffel Tower" loading="lazy" />
-            <span class="shot__place">Paris, France</span>
-          </button>
-          <button class="shot" type="button" data-shot="2" data-cursor="View" style="--d:140ms">
-            <img src="assets/img/photos/francfort-thumb.webp" alt="Frankfurt skyline at night" loading="lazy" />
-            <span class="shot__place">Frankfurt, Germany</span>
-          </button>
-          <button class="shot" type="button" data-shot="3" data-cursor="View" style="--d:210ms">
-            <img src="assets/img/photos/lac-blanc-thumb.webp" alt="Lac Blanc under snow in winter" loading="lazy" />
-            <span class="shot__place">Lac Blanc, Alsace</span>
-          </button>
-          <button class="shot" type="button" data-shot="4" data-cursor="View" style="--d:280ms">
-            <img src="assets/img/photos/venise-thumb.webp" alt="The Grand Canal in Venice" loading="lazy" />
-            <span class="shot__place">Venice, Italy</span>
-          </button>
-          <button class="shot" type="button" data-shot="5" data-cursor="View" style="--d:350ms">
-            <img src="assets/img/photos/kosovo-thumb.webp" alt="Green hills in Kosovo" loading="lazy" />
-            <span class="shot__place">Kosovo</span>
-          </button>
+        <div class="photos__strip" data-drag>
+          <button class="shot" type="button" data-shot="0" data-src="assets/img/photos/novalja.webp" data-place="Novalja, Croatia" data-alt="Sunset over the bay in Novalja" data-cursor="View"><img src="assets/img/photos/novalja-thumb.webp" alt="Sunset over the bay in Novalja" loading="lazy" draggable="false" /><span class="shot__place mono"><b>01</b>Novalja, Croatia</span></button>
+          <button class="shot" type="button" data-shot="1" data-src="assets/img/photos/paris.webp" data-place="Paris, France" data-alt="Paris at blue hour, with the Eiffel Tower" data-cursor="View"><img src="assets/img/photos/paris-thumb.webp" alt="Paris at blue hour, with the Eiffel Tower" loading="lazy" draggable="false" /><span class="shot__place mono"><b>02</b>Paris, France</span></button>
+          <button class="shot" type="button" data-shot="2" data-src="assets/img/photos/francfort.webp" data-place="Frankfurt, Germany" data-alt="Frankfurt skyline at night" data-cursor="View"><img src="assets/img/photos/francfort-thumb.webp" alt="Frankfurt skyline at night" loading="lazy" draggable="false" /><span class="shot__place mono"><b>03</b>Frankfurt, Germany</span></button>
+          <button class="shot" type="button" data-shot="3" data-src="assets/img/photos/lac-blanc.webp" data-place="Lac Blanc, Alsace" data-alt="Lac Blanc under snow in winter" data-cursor="View"><img src="assets/img/photos/lac-blanc-thumb.webp" alt="Lac Blanc under snow in winter" loading="lazy" draggable="false" /><span class="shot__place mono"><b>04</b>Lac Blanc, Alsace</span></button>
+          <button class="shot" type="button" data-shot="4" data-src="assets/img/photos/venise.webp" data-place="Venice, Italy" data-alt="The Grand Canal in Venice" data-cursor="View"><img src="assets/img/photos/venise-thumb.webp" alt="The Grand Canal in Venice" loading="lazy" draggable="false" /><span class="shot__place mono"><b>05</b>Venice, Italy</span></button>
+          <button class="shot" type="button" data-shot="5" data-src="assets/img/photos/kosovo.webp" data-place="Kosovo" data-alt="Green hills in Kosovo" data-cursor="View"><img src="assets/img/photos/kosovo-thumb.webp" alt="Green hills in Kosovo" loading="lazy" draggable="false" /><span class="shot__place mono"><b>06</b>Kosovo</span></button>
         </div>
       </div>
     </section>
 
-    <!-- ═════════════ CONTACT ═════════════ -->
-    <section class="section contact" id="contact">
-      <div class="contact__glow" aria-hidden="true"></div>
-      <div class="section__head">
-        <span class="section__index">07</span>
-        <h2 class="section__label">Contact</h2>
-      </div>
-      <h3 class="contact__title reveal" data-words>Let's talk about your <em>next project.</em></h3>
-      <p class="contact__lead reveal">I'm looking for a third-year sales internship from <strong>15 March to 4 June 2027</strong>.</p>
-      <button class="contact__email reveal" data-email="hamza.denis.pro@gmail.com" data-magnetic>
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section class="contact" id="contact" data-theme="accent">
+      <header class="section__head"><span class="mono">(07)</span><span class="mono">Contact</span></header>
+      <h2 class="contact__title" data-split>Let's talk.</h2>
+      <p class="contact__lead">I'm looking for a third-year sales internship from <strong>15 March to 4 June 2027</strong>. Write to me, I reply quickly.</p>
+      <button class="contact__email" type="button" data-email="hamza.denis.pro@gmail.com" data-cursor="Copy">
         <span>hamza.denis.pro@gmail.com</span>
-        <small>Click to copy</small>
+        <small class="mono">Click to copy</small>
       </button>
-      <div class="contact__actions reveal">
-        <a class="btn" href="assets/CV-Hamza-Denis.pdf" download data-magnetic>Download my CV (FR) <span class="arrow">↓</span></a>
-        <a class="btn btn--ghost" href="tel:+33650450264" data-magnetic>+33 6 50 45 02 64</a>
-        <a class="btn btn--ghost" href="mailto:hamza.denis.pro@gmail.com" data-magnetic>Send an email <span class="arrow">→</span></a>
+      <div class="contact__actions">
+        <a class="pill pill--ink pill--lg" href="assets/CV-Hamza-Denis.pdf" download data-magnetic>Download my CV (FR) <span aria-hidden="true">↓</span></a>
+        <a class="pill pill--line pill--lg" href="tel:+33650450264" data-magnetic>+33 6 50 45 02 64</a>
+        <a class="pill pill--line pill--lg" href="https://www.linkedin.com/in/denis-hamza-7693b5358" target="_blank" rel="noopener" data-magnetic>LinkedIn ↗</a>
       </div>
-      <ul class="contact__socials reveal">
-        <li><a href="https://www.linkedin.com/in/denis-hamza-7693b5358" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-        <li><span>Colmar, France</span></li>
-      </ul>
     </section>
   </main>
 
-  <div class="bigname" aria-hidden="true"><span data-fill>Hamza Denis</span></div>
-
-  <footer class="footer">
-    <span>© <span data-year>2026</span> Hamza Denis</span>
-    <a href="#top" class="footer__top" data-magnetic>Back to top ↑</a>
+  <footer class="footer" data-theme="dark">
+    <div class="footer__name" aria-hidden="true" data-footer-name>Hamza Denis</div>
+    <div class="footer__row mono">
+      <span>© <span data-year>2026</span> Hamza Denis</span>
+      <span>Colmar, Alsace — <span data-clock>--:--</span></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
-  <!-- Lightbox -->
-  <div class="lb" role="dialog" aria-modal="true" aria-label="Project details" hidden>
-    <div class="lb__backdrop" data-close></div>
-    <div class="lb__panel" data-lenis-prevent>
-      <button class="lb__close" data-close aria-label="Close">✕</button>
-      <div class="lb__content"></div>
-    </div>
+  <!-- Project details -->
+  <div class="drawer" role="dialog" aria-modal="true" aria-label="Project details" hidden>
+    <div class="drawer__backdrop" data-close></div>
+    <aside class="drawer__panel" data-lenis-prevent>
+      <button class="drawer__close" type="button" data-close aria-label="Close">Close ✕</button>
+      <div class="drawer__content"></div>
+    </aside>
   </div>
+  <template data-detail-tpl="meta"><p class="d__kicker mono">Digital marketing · Groupimmo Colmar · 2026</p>
+<h2 class="d__title">Building and running a full Meta Ads campaign</h2>
+<div class="d__stats">
+  <div><b>7,204</b><span>impressions</span></div>
+  <div><b>4,563</b><span>people reached</span></div>
+  <div><b>6</b><span>qualified leads</span></div>
+  <div><b>5 days</b><span>of delivery</span></div>
+</div>
+<p>During my internship at Groupimmo, I created and fully managed the company's first Meta Ads campaign.</p>
+<p>From ad strategy to launch, I handled the entire project: campaign design, audience targeting, ad creative and performance optimisation.</p>
+<p>This strategy brought in 6 qualified leads within a few days, an excellent result in the real-estate sector.</p>
+<div class="d__gallery"><img src="assets/img/mkt-meta-ads.webp" alt="Meta Ads dashboard" loading="lazy" /></div></template>
+  <template data-detail-tpl="ventes"><p class="d__kicker mono">Sales · Performance · 2025 — 2026</p>
+<h2 class="d__title">Results that speak for themselves</h2>
+<div class="d__stats">
+  <div><b>41.98%</b><span>menu rate · 1<sup>st</sup></span></div>
+  <div><b>€10.82</b><span>average basket · 1<sup>st</sup></span></div>
+  <div><b>38.1%</b><span>menu challenge · 1<sup>st</sup></span></div>
+  <div><b>€10,000+</b><span>revenue in one week</span></div>
+</div>
+<div class="d__chart"><figure class="chart" aria-label="Menu sales challenge ranking"><figcaption class="chart__title mono">Menu sales challenge · CGR · 22–24 March</figcaption><ol class="bars"><li class="bar is-me" style="--v:0.9525" tabindex="0" data-tip="37 menus out of 97 sales"><span class="bar__name">Denis (me)</span><span class="bar__track"><i></i></span><span class="bar__val">38.1%</span></li><li class="bar" style="--v:0.8175" tabindex="0" data-tip="17 menus out of 52 sales"><span class="bar__name">Matthew*</span><span class="bar__track"><i></i></span><span class="bar__val">32.7%</span></li><li class="bar" style="--v:0.7825" tabindex="0" data-tip="56 menus out of 179 sales"><span class="bar__name">Iklima</span><span class="bar__track"><i></i></span><span class="bar__val">31.3%</span></li><li class="bar" style="--v:0.6625" tabindex="0" data-tip="13 menus out of 49 sales"><span class="bar__name">Moea</span><span class="bar__track"><i></i></span><span class="bar__val">26.5%</span></li><li class="bar" style="--v:0.6000" tabindex="0" data-tip="25 menus out of 104 sales"><span class="bar__name">Thibaut F.</span><span class="bar__track"><i></i></span><span class="bar__val">24%</span></li><li class="bar" style="--v:0.4900" tabindex="0" data-tip="10 menus out of 51 sales"><span class="bar__name">Lena</span><span class="bar__track"><i></i></span><span class="bar__val">19.6%</span></li><li class="bar" style="--v:0.4250" tabindex="0" data-tip="69 menus out of 406 sales"><span class="bar__name">Borne</span><span class="bar__track"><i></i></span><span class="bar__val">17%</span></li><li class="bar" style="--v:0.3725" tabindex="0" data-tip="7 menus out of 47 sales"><span class="bar__name">Kassandre</span><span class="bar__track"><i></i></span><span class="bar__val">14.9%</span></li></ol><p class="chart__note mono">Share of menus in total sales · * manager, not competing</p></figure></div>
+<p><strong>CGR Colmar.</strong> I rank first in two of the three categories: menu sales rate and average basket.</p>
+<p><strong>Menu sales challenge.</strong> From 22 to 24 March, a contest was held between the cinema's sales staff. I finished first with a 38.1% menu sales rate, ahead of the whole team, manager included.</p>
+<blockquote class="d__quote"><p>“Here are the sales results for the two menus from 22 to 24 March. Well done to Iklima and Denis for their excellent work!”</p><cite class="mono">Message from CGR Colmar management (translated)</cite></blockquote>
+<p><strong>Maisons du Monde.</strong> As a summer sales associate, I strengthened my skills in customer advice, merchandising and sales techniques.</p>
+<p><strong>Conforama.</strong> In my best week as an intern, I generated more than €10,000 in revenue.</p>
+<p class="d__sub mono">The original tables</p>
+<div class="d__gallery d__gallery--3">
+  <img src="assets/img/vente-cgr-kpi.webp" alt="CGR sales indicator ranking" loading="lazy" />
+  <img src="assets/img/vente-cgr-menus.webp" alt="CGR menu sales results" loading="lazy" />
+  <img src="assets/img/vente-badge-mdm.webp" alt="Maisons du Monde sales badge" loading="lazy" class="on-light" />
+</div></template>
+  <template data-detail-tpl="lanmea"><p class="d__kicker mono">Marketing · Market analysis · 24-hour challenge</p>
+<h2 class="d__title">Lanméa, soaps made from sargassum seaweed</h2>
+<p>A group challenge: create a company in under 24 hours around an eco-friendly product that is useful for the environment.</p>
+<p>My team and I chose to design soaps made from sargassum, a seaweed that harms marine ecosystems when it proliferates.</p>
+<p>I designed and distributed a survey (115 respondents), then built the statistical tables to measure consumer interest. The results validated the product.</p>
+<p>Points of sale identified, manufacturing labs found, every commercialisation step mapped out: everything was set for launch.</p>
+<div class="d__gallery d__gallery--3">
+  <img src="assets/img/mkt-lanmea.webp" alt="Lanméa soap visual" loading="lazy" class="on-light" />
+  <img src="assets/img/mkt-etude-1.webp" alt="Market research results (1)" loading="lazy" />
+  <img src="assets/img/mkt-etude-2.webp" alt="Market research results (2)" loading="lazy" />
+</div></template>
+  <template data-detail-tpl="insta"><p class="d__kicker mono">Communication · Social media · Internship</p>
+<h2 class="d__title">Two Instagram posts</h2>
+<p><strong>Colmar, the magic of Christmas.</strong> A post showcasing the Colmar Christmas market: appealing content, image selection and a punchy message to catch the target audience's attention.</p>
+<p><strong>Giveaway.</strong> My internship supervisor, a sales agent in the Hohwald area, set up a partnership with a local pizzeria: a gift voucher and a bottle of rosé to win. The pizzeria gained visibility and promoted my supervisor's business to its customers.</p>
+<p>Result: around twenty new followers, a very good outcome for a recently created account.</p>
+<div class="d__gallery d__gallery--2">
+  <img src="assets/img/com-noel.webp" alt="Colmar Christmas market post" loading="lazy" />
+  <img src="assets/img/com-concours.webp" alt="Giveaway post" loading="lazy" />
+</div></template>
+  <template data-detail-tpl="eloquence"><p class="d__kicker mono">Communication · Events · University</p>
+<h2 class="d__title">Posters for the public speaking contest</h2>
+<p>I created the posters to promote an event I co-organised, with clear, attractive and informative visuals.</p>
+<p>They were shared on social media to reach a broad, targeted audience, and displayed around the university to maximise visibility among students.</p>
+<p>I added a QR code to make information and registration easy.</p>
+<div class="d__gallery d__gallery--poster"><img src="assets/img/com-eloquence-j1.webp" alt="Public speaking contest reminder poster" loading="lazy" /></div></template>
 
-  <!-- Photo gallery -->
-  <div class="gallery" role="dialog" aria-modal="true" aria-label="Photo gallery" hidden data-lenis-prevent>
-    <ul class="gallery__data" hidden><li data-src="assets/img/photos/novalja.webp" data-place="Novalja, Croatia" data-alt="Sunset over the bay in Novalja"></li><li data-src="assets/img/photos/paris.webp" data-place="Paris, France" data-alt="Paris at blue hour, with the Eiffel Tower"></li><li data-src="assets/img/photos/francfort.webp" data-place="Frankfurt, Germany" data-alt="Frankfurt skyline at night"></li><li data-src="assets/img/photos/lac-blanc.webp" data-place="Lac Blanc, Alsace" data-alt="Lac Blanc under snow in winter"></li><li data-src="assets/img/photos/venise.webp" data-place="Venice, Italy" data-alt="The Grand Canal in Venice"></li><li data-src="assets/img/photos/kosovo.webp" data-place="Kosovo" data-alt="Green hills in Kosovo"></li></ul>
-    <button class="gallery__close" type="button" aria-label="Close gallery">✕</button>
-    <button class="gallery__nav gallery__nav--prev" type="button" aria-label="Previous photo">←</button>
-    <figure class="gallery__stage">
-      <img class="gallery__img" alt="" />
-      <figcaption><span class="gallery__place"></span><span class="gallery__count"></span></figcaption>
-    </figure>
-    <button class="gallery__nav gallery__nav--next" type="button" aria-label="Next photo">→</button>
+  <!-- Photo viewer -->
+  <div class="viewer" role="dialog" aria-modal="true" aria-label="Photo gallery" hidden data-lenis-prevent>
+    <button class="viewer__close" type="button" aria-label="Close gallery">✕</button>
+    <button class="viewer__nav viewer__nav--prev" type="button" aria-label="Previous photo">←</button>
+    <figure class="viewer__stage"><img class="viewer__img" alt="" /><figcaption><span class="viewer__place"></span><span class="viewer__count mono"></span></figcaption></figure>
+    <button class="viewer__nav viewer__nav--next" type="button" aria-label="Next photo">→</button>
   </div>
 
   <div class="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/vendor/lenis.min.js" defer></script>
-  <script src="script.js?v=202610100816" defer></script>
+  <script src="js/site.js?v=202612272223" defer></script>
 </body>
 </html>
